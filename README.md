@@ -60,4 +60,7 @@ Styled with a distinct **Clinical Teal & Warm Amber** palette (`clinical_teal_th
 - **Alert Rose (`#E11D48`)** — Dropout rate, critical deviations, overdue query SLA
 - **Light Slate (`#F8FAFC`)** — Page canvas & alternate table rows
 
-
+## Author
+- **Sharvari Tijare — B.Pharm Graduate | Aspiring Clinical Data Analyst
+- **Skills: Python (Pandas) · SQL (PostgreSQL) · Power BI (DAX) · Advanced Excel
+- **Connect: LinkedIn | GitHub
