@@ -60,10 +60,4 @@ Styled with a distinct **Clinical Teal & Warm Amber** palette (`clinical_teal_th
 - **Alert Rose (`#E11D48`)** — Dropout rate, critical deviations, overdue query SLA
 - **Light Slate (`#F8FAFC`)** — Page canvas & alternate table rows
 
----
 
-## How to Run Locally
-1. Run `python scripts/generate_clinical_trial_data.py` to generate the 4 CSV files.
-2. Execute `scripts/create_clinical_schema.sql` in PostgreSQL (`clinical_trials_db`) and import CSVs in parent-to-child order: `trials` → `sites` → `patients` → `protocol_deviations`.
-3. Run `scripts/clinical_trial_queries.sql` to validate counts and site/trial KPIs.
-4. Open `dashboard/clinical_trial_tracker.pbix` in Power BI Desktop and refresh the PostgreSQL connection if prompted.
