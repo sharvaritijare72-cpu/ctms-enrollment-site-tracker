@@ -61,6 +61,6 @@ Styled with a distinct **Clinical Teal & Warm Amber** palette (`clinical_teal_th
 - **Light Slate (`#F8FAFC`)** — Page canvas & alternate table rows
 
 ## Author
-- **Sharvari Tijare — B.Pharm Graduate | Aspiring Clinical Data Analyst
-- **Skills: Python (Pandas) · SQL (PostgreSQL) · Power BI (DAX) · Advanced Excel
-- **Connect: LinkedIn | GitHub
+- Sharvari Tijare — B.Pharm Graduate | Aspiring Clinical Data Analyst
+- Skills: Python (Pandas, Numpy) · SQL (PostgreSQL) · Power BI (DAX) · Advanced Excel
+- Connect: LinkedIn | GitHub
